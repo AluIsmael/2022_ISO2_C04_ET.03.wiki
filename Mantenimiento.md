@@ -9,7 +9,7 @@ Hemos encontrado algunos errores a la hora de hacer la comprobación de la reali
 Al final de hacer los test hemos conseguido llegar a una cobertura del 97%. Solo tenemos 1 misses.
 ![Captura](https://user-images.githubusercontent.com/55651737/209404443-61ac01f4-a5a4-4d0a-ba95-f83ae23cef86.PNG)
 
-##CDP
+## CDP
 CDP no ha encontrado ningún código duplicado asi que no hace falta cambiar nada.
 ![Captura](https://user-images.githubusercontent.com/55651737/209405098-a2b2157f-fa04-4880-b0f9-95553d571ce3.PNG)
 
