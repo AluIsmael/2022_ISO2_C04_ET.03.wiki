@@ -31,3 +31,6 @@ Comentarios en Methods y Clases
 
 # Estado después del mantenimiento
 Se han solucionado parte de los errores reportados en CheckStyle, FindBugs, y Surfire. El miss del report de Jacoco es irremediable pues indica que no estamos usando el constructor de la clase aunque nunca es necesario hacerlo. Los comentarios han sido añadidos tras ver que el report de JavaDocs no mostraba nada.
+
+SurFire Report después del mantenimiento:
+![Captura](https://user-images.githubusercontent.com/55651737/209414145-12e12dd4-f202-4b76-bfee-88c70ed5a828.PNG)
