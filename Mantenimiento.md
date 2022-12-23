@@ -27,6 +27,7 @@ Checkstyle ha encontrado 43 errores de estilo que intentaremos solucionar en su 
 ![Captura3](https://user-images.githubusercontent.com/55651737/209405413-35174281-a675-4cd6-afb3-7a114c1024f7.PNG)
 
 ## JavaDoc
-Aun no tenemos ninguna documentación la cual haremos en su respectiva issue.
+Comentarios en Methods y Clases
 
 # Estado después del mantenimiento
+Se han solucionado parte de los errores reportados en CheckStyle, FindBugs, y Surfire. El miss del report de Jacoco es irremediable pues indica que no estamos usando el constructor de la clase aunque nunca es necesario hacerlo. Los comentarios han sido añadidos tras ver que el report de JavaDocs no mostraba nada.
