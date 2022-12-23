@@ -30,9 +30,3 @@ Checkstyle ha encontrado 43 errores de estilo que intentaremos solucionar en su 
 Aun no tenemos ninguna documentación la cual haremos en su respectiva issue.
 
 # Estado después del mantenimiento
-
-
-
-
-
-
