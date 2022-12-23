@@ -1,3 +1,5 @@
+Se generaron un total de 48 casos de prueba. Uno por cada combinación de valores de las 3 variables, por lo tanto un total de 2*2*12 = 48 casos de prueba.
+
 | Índice | trabajando | casaPadres | edad |
 |--------|------------|------------|------|
 | 0      | true       | true       | -1   |
