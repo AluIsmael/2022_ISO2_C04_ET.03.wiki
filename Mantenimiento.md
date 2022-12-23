@@ -20,6 +20,7 @@ PMD no ha encontrado ningún problema en el código fuente.
 ## FindBugs
 FindBugs ha encontrado 2 bugs que intentaremos solucionar en la respectiva issue.
 ![Captura](https://user-images.githubusercontent.com/55651737/209405323-16ac6ee1-06ef-4810-8f8f-adf44069d5ca.PNG)
+Tras el mantenimiento se han conseguido eliminar los 2 bugs que aparecian inicialmente, aunque ha aparecido uno más que nos sugiere hacer estática la clase cliente, lo cuál nos impide utilizar la implementación actual por lo que hemos determinado que no es suficientemente importante para cambiar la estructura de buena parte del programa por un bug menor.
 
 ## Checkstyle
 Checkstyle ha encontrado 43 errores de estilo que intentaremos solucionar en su respectiva issue.
